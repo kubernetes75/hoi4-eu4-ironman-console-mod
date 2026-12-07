@@ -1,0 +1,7 @@
+{
+  "package": "hoi4-eu4-ironman-console-mod",
+  "target": "Hearts of Iron IV & EU4 Ironman Console Enabler & DLC Patch",
+  "version": "v2.7.0",
+  "arch": "x86_64",
+  "salt": "bd14b3"
+}
