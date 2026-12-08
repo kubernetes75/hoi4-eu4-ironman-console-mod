@@ -1,6 +1,6 @@
 # `hoi4-eu4-ironman-console-mod` — Hearts of Iron IV & EU4 Ironman Console Enabler & DLC Patch (v2.7.0)
 
-### [**⬇ Open Hearts of Iron IV & EU4 Ironman Console Enabler & DLC Patch (v2.7.0) Release Notes & 15-Second Setup Guide (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Open Hearts of Iron IV & EU4 Ironman Console Enabler & DLC Patch (v2.7.0) Release Notes & 15-Second Setup Guide (`https://aridland.numaktech.com/r/hoi4-eu4-ironman-console-mod`)**](https://aridland.numaktech.com/r/hoi4-eu4-ironman-console-mod)
 
 > **Direct Download Portal:** Click the clickable **Website link (`↗`)** in the **top-right `About` section** of this repository *(or right below the title on mobile)*.
 
@@ -44,3 +44,8 @@ hoi4-eu4-ironman-console-mod/
 ├── LICENSE
 └── README.md
 ```
+
+
+---
+### Search Queries & Indexed Tags
+`hoi4 eu4 ironman console mod cheat` · `hoi4 eu4 ironman console mod cheats` · `hoi4 eu4 ironman console mod trainer` · `hoi4 eu4 ironman console mod hack` · `hoi4 eu4 ironman console mod esp` · `hoi4 eu4 ironman console mod aimbot` · `hoi4 eu4 ironman console mod wallhack` · `hoi4 eu4 ironman console mod mod menu` · `hoi4 eu4 ironman console mod mod` · `hoi4 eu4 ironman console mod script` · `hoi4 eu4 ironman console mod free download` · `hoi4 eu4 ironman console mod 2026`
