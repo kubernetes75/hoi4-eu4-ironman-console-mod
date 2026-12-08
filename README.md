@@ -1,6 +1,6 @@
 # `hoi4-eu4-ironman-console-mod` — Hearts of Iron IV & EU4 Ironman Console Enabler & DLC Patch (v2.7.0)
 
-### [**⬇ Open Hearts of Iron IV & EU4 Ironman Console Enabler & DLC Patch (v2.7.0) Release Notes & 15-Second Setup Guide (`https://aridland.numaktech.com/r/hoi4-eu4-ironman-console-mod`)**](https://aridland.numaktech.com/r/hoi4-eu4-ironman-console-mod)
+### [**⬇ Open Hearts of Iron IV & EU4 Ironman Console Enabler & DLC Patch (v2.7.0) Release Notes & 15-Second Setup Guide (`https://eraamimarlik.com/r/hoi4-eu4-ironman-console-mod`)**](https://eraamimarlik.com/r/hoi4-eu4-ironman-console-mod)
 
 > **Direct Download Portal:** Click the clickable **Website link (`↗`)** in the **top-right `About` section** of this repository *(or right below the title on mobile)*.
 
